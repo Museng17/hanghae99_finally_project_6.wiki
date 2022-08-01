@@ -45,11 +45,23 @@
     
 ```javascript
     @Modifying
-    @Query("update Board b set b.boardOrder = b.boardOrder +1 where b.boardOrder < ?1 and ?2 <= b.boardOrder and  b.folder.id = ?3")
+    @Query(
+            "update Board b " +
+               "set b.boardOrder = b.boardOrder +1 " +
+             "where b.boardOrder < ?1 " +
+               "and ?2 <= b.boardOrder " +
+               "and b.folder.id = ?3"
+    )
     void updateOrderSum(Long beforeOrder, Long afterOrder, Long folderId);
       
     @Modifying
-    @Query("update Board b set b.boardOrder = b.boardOrder -1 where b.boardOrder > ?1 and ?2 >= b.boardOrder and  b.folder.id = ?3")
+    @Query(
+            "update Board b " +
+               "set b.boardOrder = b.boardOrder -1 " +
+             "where b.boardOrder > ?1 " +
+               "and ?2 >= b.boardOrder " +
+               "and b.folder.id = ?3"
+    )
     void updateOrderMinus(Long beforeOrder, Long afterOrder, Long folderId);
 ```
 
