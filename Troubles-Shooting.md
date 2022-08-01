@@ -1,4 +1,4 @@
-# 이미지파일 확장자 체크에서 확장자를 캐치 못하는 버그 발생
+# ⭐️ 이미지파일 확장자 체크에서 확장자를 캐치 못하는 버그 발생
 
 
 <br>
@@ -62,7 +62,7 @@ og태그에서 크롤링해오는 경우 아래처럼 확장자 체크를 하지
 <br>
 <br>
 
-# List 순회 중 만난 ConcurrentModificationException 에러
+# ⭐️ List 순회 중 만난 ConcurrentModificationException 에러
 📍  `에러 발생한 배경`  
 
 아래의 테스트코드는 originStringList에 A~E가 문자열로 저장되어있다. originStringList를 for-loop를 사용해 특정 값을 제거하는 로직에서 에러가 발생했다.    
