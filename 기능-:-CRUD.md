@@ -1,4 +1,8 @@
-# 조각(게시물), 모음(폴더) CRUD
+
+# 조각(게시물), 모음(폴더) CRUD  
+
+![화면 캡처 2022-08-01 144750](https://user-images.githubusercontent.com/81284265/182080594-80f40148-0e08-4dfc-afc1-99a8c4c15fd2.png)  
+
 __1. 조각, 모음 검색 및 필터(최신순, 사용자 지정순) 적용__  
 
 <details>
@@ -86,7 +90,75 @@ __4. 조각에 해당되는 카테고리만 카테고리 목록에 나올 수 �
 </div>
 </details>
 
+<br>
+<br>
+<br>
 
 # 성능 개선 사항
 
 
+![제목 없는 디자인 (1)](https://user-images.githubusercontent.com/81284265/182080676-b75e1293-0c77-4606-a932-55a8c59b8e25.png)
+
+__1. DB에서 COUNT(*) 를 안쓰기 위해 테이블 컬럼에 count를 세는 컬럼 생성__  
+
+<details>
+<summary>💻 자세히 보기 </summary>
+<div markdown="1">       
+
+![User](https://user-images.githubusercontent.com/81284265/182078511-1d45845b-1c0a-49e6-890e-eb91aa53da0b.png)
+```java 
+        // 실제 board 생성 및 foler가 생성시 user의 cnt 에 +1 를 해준는 로직
+        Users findUser = userinfoHttpRequest.userFindByToken(request);
+        findFolder.updateBoardCnt(findFolder.getBoardCnt() + 1);
+        findUser.updateBoardCnt(findUser.getBoardCnt() + 1);
+```
+
+***
+
+
+![화면 캡처 2022-08-01 143033](https://user-images.githubusercontent.com/81284265/182078515-67914d25-9b07-457f-9286-ef06cefc8cbd.png)
+```java
+  // folder 안에서 게시물이 생성되었을 때 boardCnt에 +1를 해주는 로직
+  Folder folder = findFolder(
+                boardRequestDto.getFolderId(),
+                request
+  );
+  folder.setBoardCnt(folder.getBoardCnt() + 1);
+
+```
+
+
+</div>
+</details>
+
+<br>
+
+__2. 벌크성 수정 쿼리로 반복된 쿼리 제거__  
+
+<details>
+<summary>💻 코드 보기</summary>
+<div markdown="1">       
+
+```java
+    // 폴더 및 게시글의 order를 변경할 때 일어나는 쿼리입니다.
+    @Modifying
+    @Query("update Board b set b.boardOrder = b.boardOrder +1 where b.boardOrder < ?1 and ?2 <= b.boardOrder and  b.folder.id = ?3")
+    void updateOrderSum(Long beforeOrder, Long afterOrder, Long folderId);
+
+    @Modifying
+    @Query("update Board b set b.boardOrder = b.boardOrder -1 where b.boardOrder > ?1 and ?2 >= b.boardOrder and  b.folder.id = ?3")
+    void updateOrderMinus(Long beforeOrder, Long afterOrder, Long folderId);
+
+    @Modifying
+    @Query("update Folder f set f.folderOrder = f.folderOrder +1 where f.folderOrder < ?1 and ?2 <= f.folderOrder ")
+    void updateOrderSum(Long beforeOrder, Long afterOrder);
+
+    @Modifying
+    @Query("update Folder f set f.folderOrder = f.folderOrder -1 where f.folderOrder > ?1 and ?2 >= f.folderOrder ")
+    void updateOrderMinus(Long beforeOrder, Long afterOrder);
+
+
+```
+
+</div>
+</details>
