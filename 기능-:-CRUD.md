@@ -1,9 +1,6 @@
 
 # 조각(게시물), 모음(폴더) CRUD  
 
-
-
-![화면 캡처 2022-08-01 152215](https://user-images.githubusercontent.com/81284265/182085683-9a49fd82-9610-470a-97d7-ed5fef9339b2.png)
 ### 1. 조각, 모음 검색 및 필터(최신순, 사용자 지정순) 적용
 <details>
 <summary>💻 API Request 보기</summary>
@@ -14,10 +11,11 @@
 
 </div>
 </details>
+![화면 캡처 2022-08-01 152215](https://user-images.githubusercontent.com/81284265/182085683-9a49fd82-9610-470a-97d7-ed5fef9339b2.png)
+
+***
 
 <br>
-
-![더보기](https://user-images.githubusercontent.com/81284265/182085696-ecb50273-1810-438c-8ac4-0cee97b86d42.png)
 
 ### 2. 조회시 Pageable를 통해 페이징 적용
 
@@ -42,9 +40,11 @@
 </details>
 
 
+![더보기](https://user-images.githubusercontent.com/81284265/182085696-ecb50273-1810-438c-8ac4-0cee97b86d42.png)
+
 <br>
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/81284265/182085709-f64f4c67-7a5b-4b33-9e6e-c59205c3812f.gif)
+***
 
 ### 3. 조각, 모음 정렬 순서를 사용자가 직접 순서를 정렬할 수 있도록 적용
 
@@ -78,10 +78,13 @@
 </div>
 </details>
 
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/81284265/182085709-f64f4c67-7a5b-4b33-9e6e-c59205c3812f.gif)
+
+***
+
 <br>
 
 __4. 조각에 해당되는 카테고리만 카테고리 목록에 나올 수 있도록 적용__  
-
 
 
 <details>
