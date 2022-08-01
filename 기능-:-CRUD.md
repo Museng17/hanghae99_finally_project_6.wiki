@@ -40,8 +40,8 @@
 </div>
 </details>
 
+![더보기](https://user-images.githubusercontent.com/81284265/182088279-0ccd7ccb-040f-4b15-afa8-43cc6d097101.png)
 
-![더보기](https://user-images.githubusercontent.com/81284265/182085696-ecb50273-1810-438c-8ac4-0cee97b86d42.png)
 
 <br>
 
@@ -79,7 +79,7 @@
 </div>
 </details>
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/81284265/182085709-f64f4c67-7a5b-4b33-9e6e-c59205c3812f.gif)
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/81284265/182087947-20a638d4-abbd-4437-a21f-fef3711b1d5c.gif)
 
 ***
 
