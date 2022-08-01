@@ -1,4 +1,4 @@
-# ⭐️ CustomException을 사용하는 이유
+# ⭐️ CustomException 사용
 우리는 CustomException을 만들어 아래와 같은 이유로 예상가능한 범위에 예외처리를 해주었다. 
 
 1. 프론트에게 통일되고 정확한 에러 메세지 전달
