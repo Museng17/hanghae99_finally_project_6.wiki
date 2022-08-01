@@ -1,7 +1,7 @@
 
 # 조각(게시물), 모음(폴더) CRUD  
 
-__1. 조각, 모음 검색 및 필터(최신순, 사용자 지정순) 적용__
+### 1. 조각, 모음 검색 및 필터(최신순, 사용자 지정순) 적용
 <details>
 <summary>💻 API Request 보기</summary>
 <div markdowN="1">
