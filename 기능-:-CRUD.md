@@ -102,6 +102,9 @@ __4. 조각에 해당되는 카테고리만 카테고리 목록에 나올 수 �
 </div>
 </details>
 
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/81284265/182090020-4eee61e9-895c-40ed-99b8-bdbaff213962.gif)
+
+
 <br>
 <br>
 <br>
