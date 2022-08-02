@@ -175,6 +175,59 @@ __2. 벌크성 수정 쿼리로 반복된 쿼리 제거__
 </div>
 </details>
 
+<br>
+
+__3. 첫번째 n+1 개선 fetch전략__
+- 조회한 변수를 return 해주지 않거나 조회한 객체만 사용한다면 fetch = FetchType.LAZY 를 사용하여 n+1를 개선함
+<details>
+<summary>💻 코드 보기</summary>
+<div markdown="1">     
+
+```java
+    @ManyToOne(fetch = FetchType.LAZY)
+    private Users users;
+```
+  
+</div>
+</details>
+
+<br>
+  
+__4. 두번째 n+1 개선 @EntityGraph 사용하기__  
+  
+- 조회한 객체를 리턴해주거나 n+1가 일어난다면 @EntityGraph사용하여 join 쿼리로 만들어줌
+<details>
+<summary>💻 코드 보기</summary>
+<div markdown="1">     
+
+<br>
+
+- 자주 사용하는 EntityGraph이므로 NamedEntityGraph로 정의를 해준다.  
+
+```java
+@Entity
+@NamedEntityGraph(name = "Board.fetchUser", attributeNodes = @NamedAttributeNode("users"))
+public class Board extends TimeStamp {
+    ....
+}
+```
+
+<br>
+
+- n+1가 아닌 join쿼리를 진행하도록 EntityGraph를 사용하여 fetch join 사용  
+
+```java
+    @EntityGraph("Board.fetchUser")
+    List<Board> findById();
+```
+  
+</div>
+</details>
+
+
+  
+</div>
+</details>
 
 
 <br>
