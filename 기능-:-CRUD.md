@@ -185,8 +185,8 @@ __2. 벌크성 수정 쿼리로 반복된 쿼리 제거__
 
 ### 1. 피드백 
 
-🎁 피드백 : 저장하고싶은 링크 중 http://www.google.com 입력 시 http://http://www.google.com 이 입력이 됨
+🎁 피드백 : 저장하고싶은 링크 중 `http://www.google.com` 입력 시 `http://http://www.google.com` 로 입력이 됨
 
-🧨 문제점 : 유저가 https://를 입력안했을 때 https://를 붙혀주도록 했지만 유저가 http:// 를 입력하면 https://를 입력안한 걸로 처리하므로 http://http://www.google.com로 처리가 되는 현상이 발생
+🧨 문제점 : 유저가 `https://` 를 입력안했을 때 `https://` 를 붙혀주도록 했지만 유저가 `http://` 를 입력하면 `https://` 를 입력안한 걸로 처리하므로 `http://http://www.google.com` 로 처리가 되는 현상이 발생
 
-⭐️ 해결 : 기존에는 https://에 대한 체크만 해줬지만 http://에 대한 체크도 진행하였습니다.
+⭐️ 해결 : 기존에는 `https://` 에 대한 체크만 해줬지만 `http://` 에 대한 체크도 진행하였습니다.
