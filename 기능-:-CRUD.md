@@ -193,9 +193,9 @@ __3. 첫번째 n+1 개선 fetch전략__
 
 <br>
   
-__4. 두번째 n+1 개선 @EntityGraph 사용하기__  
+__4. 두번째 n+1 개선 @EntityGraph 으로 Fetch Join 사용__  
   
-- 조회한 객체를 리턴해주거나 n+1가 일어난다면 @EntityGraph사용하여 join 쿼리로 만들어줌
+- 조회한 객체를 리턴해주거나 n+1가 일어난다면 @EntityGraph 으로 Fetch Join을 사용한다.
 <details>
 <summary>💻 코드 보기</summary>
 <div markdown="1">     
