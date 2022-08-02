@@ -234,7 +234,7 @@ public class Board extends TimeStamp {
 <br>
 <br>
 
-# 🔍 유저 피드백 개선
+# ⚙️ 유저 피드백 개선
 
 ### 1. 피드백 
 
