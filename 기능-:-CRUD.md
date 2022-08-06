@@ -220,6 +220,12 @@ public class Board extends TimeStamp {
     @EntityGraph("Board.fetchUser")
     List<Board> findById();
 ```
+
+
+- n+1 문제 개선으로 속도 개선 자료입니다.  
+
+
+![개선 후](https://user-images.githubusercontent.com/81284265/183238349-e1bd5861-7fc0-485b-ba53-9acbd7042087.png)
   
 </div>
 </details>
@@ -228,6 +234,11 @@ public class Board extends TimeStamp {
   
 </div>
 </details>
+
+
+
+
+
 
 
 <br>
